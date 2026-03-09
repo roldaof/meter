@@ -1,13 +1,13 @@
 # Requirements: DIST
 
 **Defined:** 2026-03-09
-**Core Value:** Measuring the straight-line distance between two GPS positions with zero friction — tap, walk, read.
+**Core Value:** Measuring the straight-line distance between two GPS positions with zero friction -- tap, walk, read.
 
 ## v1 Requirements
 
 Requirements for initial release. Each maps to roadmap phases.
 
-### A→B Mode
+### A-to-B Mode
 
 - [ ] **AB-01**: User can tap to capture Point A GPS position with coordinates and accuracy displayed
 - [ ] **AB-02**: User can tap to capture Point B GPS position with coordinates and accuracy displayed
@@ -33,22 +33,22 @@ Requirements for initial release. Each maps to roadmap phases.
 - [ ] **GPS-02**: GPS uses high accuracy mode (enableHighAccuracy: true)
 - [ ] **GPS-03**: GPS timeout set to 10000ms, maximumAge 0, distanceFilter 1m for Live mode
 - [ ] **GPS-04**: Coordinates displayed to 6 decimal places
-- [ ] **GPS-05**: Accuracy displayed as ±Xm rounded to nearest metre
+- [ ] **GPS-05**: Accuracy displayed as +/-Xm rounded to nearest metre
 - [ ] **GPS-06**: Loading state shown during GPS acquisition (especially iOS cold start)
 
 ### Display Formatting
 
 - [ ] **FMT-01**: Distance < 1000m displayed as whole metres (e.g. "47 m")
-- [ ] **FMT-02**: Distance 1.00–99.99 km displayed with two decimal places (e.g. "3.47 km")
+- [ ] **FMT-02**: Distance 1.00-99.99 km displayed with two decimal places (e.g. "3.47 km")
 - [ ] **FMT-03**: Distance 100+ km displayed as whole km (e.g. "143 km")
 
 ### UI & Visual Design
 
 - [ ] **UI-01**: Single screen app with no navigation stack
-- [ ] **UI-02**: Tab toggle at top to switch between A→B and Live modes
+- [ ] **UI-02**: Tab toggle at top to switch between A-to-B and Live modes
 - [ ] **UI-03**: Monospace font (DM Mono or similar)
 - [ ] **UI-04**: Off-white background (#F7F7F2)
-- [ ] **UI-05**: Dark result panel (#1A1A1A) with white bold 56–64pt distance text
+- [ ] **UI-05**: Dark result panel (#1A1A1A) with white bold 56-64pt distance text
 - [ ] **UI-06**: Forest green (#2E7D32) for active/success states
 - [ ] **UI-07**: Distance number is the most visually dominant element on screen
 - [ ] **UI-08**: No bottom tab bar, no header navigation bar, generous vertical padding
@@ -70,7 +70,7 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ## v2 Requirements
 
-None identified — the app is intentionally minimal.
+None identified -- the app is intentionally minimal.
 
 ## Out of Scope
 
@@ -95,13 +95,52 @@ Which phases cover which requirements. Updated during roadmap creation.
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| (Populated during roadmap creation) | | |
+| AB-01 | Phase 1 | Pending |
+| AB-02 | Phase 1 | Pending |
+| AB-03 | Phase 1 | Pending |
+| AB-04 | Phase 1 | Pending |
+| AB-05 | Phase 1 | Pending |
+| AB-06 | Phase 1 | Pending |
+| AB-07 | Phase 1 | Pending |
+| LIVE-01 | Phase 2 | Pending |
+| LIVE-02 | Phase 2 | Pending |
+| LIVE-03 | Phase 2 | Pending |
+| LIVE-04 | Phase 2 | Pending |
+| LIVE-05 | Phase 2 | Pending |
+| LIVE-06 | Phase 2 | Pending |
+| LIVE-07 | Phase 2 | Pending |
+| GPS-01 | Phase 1 | Pending |
+| GPS-02 | Phase 1 | Pending |
+| GPS-03 | Phase 1 | Pending |
+| GPS-04 | Phase 1 | Pending |
+| GPS-05 | Phase 1 | Pending |
+| GPS-06 | Phase 1 | Pending |
+| FMT-01 | Phase 1 | Pending |
+| FMT-02 | Phase 1 | Pending |
+| FMT-03 | Phase 1 | Pending |
+| UI-01 | Phase 1 | Pending |
+| UI-02 | Phase 1 | Pending |
+| UI-03 | Phase 1 | Pending |
+| UI-04 | Phase 1 | Pending |
+| UI-05 | Phase 1 | Pending |
+| UI-06 | Phase 1 | Pending |
+| UI-07 | Phase 1 | Pending |
+| UI-08 | Phase 1 | Pending |
+| ERR-01 | Phase 3 | Pending |
+| ERR-02 | Phase 3 | Pending |
+| ERR-03 | Phase 3 | Pending |
+| ERR-04 | Phase 3 | Pending |
+| ERR-05 | Phase 3 | Pending |
+| PERM-01 | Phase 1 | Pending |
+| PERM-02 | Phase 1 | Pending |
+| PERM-03 | Phase 1 | Pending |
+| PERM-04 | Phase 1 | Pending |
 
 **Coverage:**
-- v1 requirements: 30 total
-- Mapped to phases: 0
-- Unmapped: 30
+- v1 requirements: 40 total
+- Mapped to phases: 40
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-03-09*
-*Last updated: 2026-03-09 after initial definition*
+*Last updated: 2026-03-09 after roadmap creation*
