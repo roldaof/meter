@@ -28,12 +28,12 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Straight-line distance appears immediately when both points are set, formatted in metres or kilometres based on magnitude
   4. User can overwrite either point with a new capture and see the distance recalculate, or reset to clear everything
   5. Tab toggle is visible at top of screen with A-to-B selected by default and Live mode available (but not yet functional beyond placeholder)
-**Plans**: TBD
+**Plans**: 3 plans
 
 Plans:
-- [ ] 01-01: TBD
-- [ ] 01-02: TBD
-- [ ] 01-03: TBD
+- [ ] 01-01-PLAN.md -- Scaffold Expo project, types, theme, utility functions with TDD tests
+- [ ] 01-02-PLAN.md -- UI components (TabToggle, PointCard, Connector, ResultPanel) and GPS capture hook
+- [ ] 01-03-PLAN.md -- MainScreen + App.tsx integration and on-device verification
 
 ### Phase 2: Live Tracking Mode
 **Goal**: User can set an origin point and watch distance update in real time as they move
@@ -69,6 +69,6 @@ Phases execute in numeric order: 1 -> 2 -> 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation + A-to-B Measurement | 0/? | Not started | - |
+| 1. Foundation + A-to-B Measurement | 0/3 | Planning complete | - |
 | 2. Live Tracking Mode | 0/? | Not started | - |
 | 3. Error Handling + Release Hardening | 0/? | Not started | - |
