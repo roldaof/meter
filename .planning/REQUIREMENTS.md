@@ -29,27 +29,27 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### GPS & Calculation
 
-- [ ] **GPS-01**: Distance calculated using Haversine formula (Earth radius 6371000m)
+- [x] **GPS-01**: Distance calculated using Haversine formula (Earth radius 6371000m)
 - [ ] **GPS-02**: GPS uses high accuracy mode (enableHighAccuracy: true)
 - [ ] **GPS-03**: GPS timeout set to 10000ms, maximumAge 0, distanceFilter 1m for Live mode
-- [ ] **GPS-04**: Coordinates displayed to 6 decimal places
-- [ ] **GPS-05**: Accuracy displayed as +/-Xm rounded to nearest metre
+- [x] **GPS-04**: Coordinates displayed to 6 decimal places
+- [x] **GPS-05**: Accuracy displayed as +/-Xm rounded to nearest metre
 - [ ] **GPS-06**: Loading state shown during GPS acquisition (especially iOS cold start)
 
 ### Display Formatting
 
-- [ ] **FMT-01**: Distance < 1000m displayed as whole metres (e.g. "47 m")
-- [ ] **FMT-02**: Distance 1.00-99.99 km displayed with two decimal places (e.g. "3.47 km")
-- [ ] **FMT-03**: Distance 100+ km displayed as whole km (e.g. "143 km")
+- [x] **FMT-01**: Distance < 1000m displayed as whole metres (e.g. "47 m")
+- [x] **FMT-02**: Distance 1.00-99.99 km displayed with two decimal places (e.g. "3.47 km")
+- [x] **FMT-03**: Distance 100+ km displayed as whole km (e.g. "143 km")
 
 ### UI & Visual Design
 
 - [ ] **UI-01**: Single screen app with no navigation stack
 - [ ] **UI-02**: Tab toggle at top to switch between A-to-B and Live modes
-- [ ] **UI-03**: Monospace font (DM Mono or similar)
-- [ ] **UI-04**: Off-white background (#F7F7F2)
+- [x] **UI-03**: Monospace font (DM Mono or similar)
+- [x] **UI-04**: Off-white background (#F7F7F2)
 - [ ] **UI-05**: Dark result panel (#1A1A1A) with white bold 56-64pt distance text
-- [ ] **UI-06**: Forest green (#2E7D32) for active/success states
+- [x] **UI-06**: Forest green (#2E7D32) for active/success states
 - [ ] **UI-07**: Distance number is the most visually dominant element on screen
 - [ ] **UI-08**: No bottom tab bar, no header navigation bar, generous vertical padding
 
@@ -64,9 +64,9 @@ Requirements for initial release. Each maps to roadmap phases.
 ### Permissions & Platform
 
 - [ ] **PERM-01**: App requests foreground location permission only
-- [ ] **PERM-02**: iOS NSLocationWhenInUseUsageDescription set with privacy-focused message
-- [ ] **PERM-03**: No background location, motion, health, camera, or contacts permissions requested
-- [ ] **PERM-04**: Built with Expo (managed workflow) and TypeScript
+- [x] **PERM-02**: iOS NSLocationWhenInUseUsageDescription set with privacy-focused message
+- [x] **PERM-03**: No background location, motion, health, camera, or contacts permissions requested
+- [x] **PERM-04**: Built with Expo (managed workflow) and TypeScript
 
 ## v2 Requirements
 
@@ -109,21 +109,21 @@ Which phases cover which requirements. Updated during roadmap creation.
 | LIVE-05 | Phase 2 | Pending |
 | LIVE-06 | Phase 2 | Pending |
 | LIVE-07 | Phase 2 | Pending |
-| GPS-01 | Phase 1 | Pending |
+| GPS-01 | Phase 1 | Complete |
 | GPS-02 | Phase 1 | Pending |
 | GPS-03 | Phase 1 | Pending |
-| GPS-04 | Phase 1 | Pending |
-| GPS-05 | Phase 1 | Pending |
+| GPS-04 | Phase 1 | Complete |
+| GPS-05 | Phase 1 | Complete |
 | GPS-06 | Phase 1 | Pending |
-| FMT-01 | Phase 1 | Pending |
-| FMT-02 | Phase 1 | Pending |
-| FMT-03 | Phase 1 | Pending |
+| FMT-01 | Phase 1 | Complete |
+| FMT-02 | Phase 1 | Complete |
+| FMT-03 | Phase 1 | Complete |
 | UI-01 | Phase 1 | Pending |
 | UI-02 | Phase 1 | Pending |
-| UI-03 | Phase 1 | Pending |
-| UI-04 | Phase 1 | Pending |
+| UI-03 | Phase 1 | Complete |
+| UI-04 | Phase 1 | Complete |
 | UI-05 | Phase 1 | Pending |
-| UI-06 | Phase 1 | Pending |
+| UI-06 | Phase 1 | Complete |
 | UI-07 | Phase 1 | Pending |
 | UI-08 | Phase 1 | Pending |
 | ERR-01 | Phase 3 | Pending |
@@ -132,9 +132,9 @@ Which phases cover which requirements. Updated during roadmap creation.
 | ERR-04 | Phase 3 | Pending |
 | ERR-05 | Phase 3 | Pending |
 | PERM-01 | Phase 1 | Pending |
-| PERM-02 | Phase 1 | Pending |
-| PERM-03 | Phase 1 | Pending |
-| PERM-04 | Phase 1 | Pending |
+| PERM-02 | Phase 1 | Complete |
+| PERM-03 | Phase 1 | Complete |
+| PERM-04 | Phase 1 | Complete |
 
 **Coverage:**
 - v1 requirements: 40 total
