@@ -12,10 +12,10 @@ Requirements for initial release. Each maps to roadmap phases.
 - [ ] **AB-01**: User can tap to capture Point A GPS position with coordinates and accuracy displayed
 - [ ] **AB-02**: User can tap to capture Point B GPS position with coordinates and accuracy displayed
 - [ ] **AB-03**: User sees straight-line distance calculated via Haversine as soon as both points are set
-- [ ] **AB-04**: User sees vertical dotted connector line between A and B cards that turns green when both set
+- [x] **AB-04**: User sees vertical dotted connector line between A and B cards that turns green when both set
 - [ ] **AB-05**: User can tap either point again to overwrite with new position
 - [ ] **AB-06**: User can reset to clear both points and result
-- [ ] **AB-07**: User sees loading state while GPS is acquiring position
+- [x] **AB-07**: User sees loading state while GPS is acquiring position
 
 ### Live Mode
 
@@ -30,11 +30,11 @@ Requirements for initial release. Each maps to roadmap phases.
 ### GPS & Calculation
 
 - [x] **GPS-01**: Distance calculated using Haversine formula (Earth radius 6371000m)
-- [ ] **GPS-02**: GPS uses high accuracy mode (enableHighAccuracy: true)
-- [ ] **GPS-03**: GPS timeout set to 10000ms, maximumAge 0, distanceFilter 1m for Live mode
+- [x] **GPS-02**: GPS uses high accuracy mode (enableHighAccuracy: true)
+- [x] **GPS-03**: GPS timeout set to 10000ms, maximumAge 0, distanceFilter 1m for Live mode
 - [x] **GPS-04**: Coordinates displayed to 6 decimal places
 - [x] **GPS-05**: Accuracy displayed as +/-Xm rounded to nearest metre
-- [ ] **GPS-06**: Loading state shown during GPS acquisition (especially iOS cold start)
+- [x] **GPS-06**: Loading state shown during GPS acquisition (especially iOS cold start)
 
 ### Display Formatting
 
@@ -45,13 +45,13 @@ Requirements for initial release. Each maps to roadmap phases.
 ### UI & Visual Design
 
 - [ ] **UI-01**: Single screen app with no navigation stack
-- [ ] **UI-02**: Tab toggle at top to switch between A-to-B and Live modes
+- [x] **UI-02**: Tab toggle at top to switch between A-to-B and Live modes
 - [x] **UI-03**: Monospace font (DM Mono or similar)
 - [x] **UI-04**: Off-white background (#F7F7F2)
-- [ ] **UI-05**: Dark result panel (#1A1A1A) with white bold 56-64pt distance text
+- [x] **UI-05**: Dark result panel (#1A1A1A) with white bold 56-64pt distance text
 - [x] **UI-06**: Forest green (#2E7D32) for active/success states
-- [ ] **UI-07**: Distance number is the most visually dominant element on screen
-- [ ] **UI-08**: No bottom tab bar, no header navigation bar, generous vertical padding
+- [x] **UI-07**: Distance number is the most visually dominant element on screen
+- [x] **UI-08**: No bottom tab bar, no header navigation bar, generous vertical padding
 
 ### Error Handling
 
@@ -63,7 +63,7 @@ Requirements for initial release. Each maps to roadmap phases.
 
 ### Permissions & Platform
 
-- [ ] **PERM-01**: App requests foreground location permission only
+- [x] **PERM-01**: App requests foreground location permission only
 - [x] **PERM-02**: iOS NSLocationWhenInUseUsageDescription set with privacy-focused message
 - [x] **PERM-03**: No background location, motion, health, camera, or contacts permissions requested
 - [x] **PERM-04**: Built with Expo (managed workflow) and TypeScript
@@ -98,10 +98,10 @@ Which phases cover which requirements. Updated during roadmap creation.
 | AB-01 | Phase 1 | Pending |
 | AB-02 | Phase 1 | Pending |
 | AB-03 | Phase 1 | Pending |
-| AB-04 | Phase 1 | Pending |
+| AB-04 | Phase 1 | Complete |
 | AB-05 | Phase 1 | Pending |
 | AB-06 | Phase 1 | Pending |
-| AB-07 | Phase 1 | Pending |
+| AB-07 | Phase 1 | Complete |
 | LIVE-01 | Phase 2 | Pending |
 | LIVE-02 | Phase 2 | Pending |
 | LIVE-03 | Phase 2 | Pending |
@@ -110,28 +110,28 @@ Which phases cover which requirements. Updated during roadmap creation.
 | LIVE-06 | Phase 2 | Pending |
 | LIVE-07 | Phase 2 | Pending |
 | GPS-01 | Phase 1 | Complete |
-| GPS-02 | Phase 1 | Pending |
-| GPS-03 | Phase 1 | Pending |
+| GPS-02 | Phase 1 | Complete |
+| GPS-03 | Phase 1 | Complete |
 | GPS-04 | Phase 1 | Complete |
 | GPS-05 | Phase 1 | Complete |
-| GPS-06 | Phase 1 | Pending |
+| GPS-06 | Phase 1 | Complete |
 | FMT-01 | Phase 1 | Complete |
 | FMT-02 | Phase 1 | Complete |
 | FMT-03 | Phase 1 | Complete |
 | UI-01 | Phase 1 | Pending |
-| UI-02 | Phase 1 | Pending |
+| UI-02 | Phase 1 | Complete |
 | UI-03 | Phase 1 | Complete |
 | UI-04 | Phase 1 | Complete |
-| UI-05 | Phase 1 | Pending |
+| UI-05 | Phase 1 | Complete |
 | UI-06 | Phase 1 | Complete |
-| UI-07 | Phase 1 | Pending |
-| UI-08 | Phase 1 | Pending |
+| UI-07 | Phase 1 | Complete |
+| UI-08 | Phase 1 | Complete |
 | ERR-01 | Phase 3 | Pending |
 | ERR-02 | Phase 3 | Pending |
 | ERR-03 | Phase 3 | Pending |
 | ERR-04 | Phase 3 | Pending |
 | ERR-05 | Phase 3 | Pending |
-| PERM-01 | Phase 1 | Pending |
+| PERM-01 | Phase 1 | Complete |
 | PERM-02 | Phase 1 | Complete |
 | PERM-03 | Phase 1 | Complete |
 | PERM-04 | Phase 1 | Complete |
